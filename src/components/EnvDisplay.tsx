@@ -1,13 +1,11 @@
 'use client';
 
 export default function EnvDisplay() {
-
   // NEXT_PUBLIC_ 접두사가 있는 환경변수는 클라이언트에서 접근 가능
   const apiUrl = process.env.NEXT_PUBLIC_API_URL || '설정되지 않음';
   const appName = process.env.NEXT_PUBLIC_APP_NAME || '앱 이름';
   const appVersion = process.env.NEXT_PUBLIC_APP_VERSION || '버전 정보 없음';
   const apiSecretKey = process.env.API_SECRET_KEY || '비밀키 없음';
-
 
   return (
     <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8">
@@ -53,16 +51,14 @@ export default function EnvDisplay() {
           </div>
         </div>
 
-
         <div className="mt-4 p-4 bg-yellow-50 dark:bg-yellow-900/20 rounded-lg border border-yellow-200 dark:border-yellow-800">
           <div className="text-sm text-yellow-800 dark:text-yellow-200">
-            <strong>💡 참고:</strong> NEXT_PUBLIC_ 접두사가 있는 환경변수만 클라이언트에서
-            접근 가능합니다. 비밀키나 서버 전용 변수는 NEXT_PUBLIC_ 접두사를 사용하지
-            마세요.
+            <strong>💡 참고:</strong> NEXT_PUBLIC_ 접두사가 있는 환경변수만
+            클라이언트에서 접근 가능합니다. 비밀키나 서버 전용 변수는
+            NEXT_PUBLIC_ 접두사를 사용하지 마세요.
           </div>
         </div>
       </div>
     </div>
   );
 }
-
